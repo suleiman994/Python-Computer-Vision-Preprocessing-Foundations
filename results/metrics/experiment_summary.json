@@ -1,0 +1,38 @@
+{
+  "series": "Computer Vision, Hardware and Sensor Fusion",
+  "phase": 1,
+  "topic": "Computer vision preprocessing foundations",
+  "image_shape": [
+    160,
+    220,
+    3
+  ],
+  "best_denoising_method": {
+    "method": "Median filter",
+    "mse": 0.00029456796540354327,
+    "psnr_db": 35.30814484937179,
+    "global_ssim": 0.9904539350982259
+  },
+  "best_segmentation_preprocessing": {
+    "method": "Otsu saturation",
+    "accuracy": 0.9999715909090909,
+    "precision": 0.9998636487592037,
+    "recall": 1.0,
+    "iou": 0.9998636487592037,
+    "dice": 0.9999318197313697,
+    "false_positive_rate": 3.588473822083468e-05
+  },
+  "connected_component_count": 3,
+  "important_notes": [
+    "Preprocessing changes the signal presented to every downstream perception algorithm.",
+    "RGB, grayscale, and HSV separate different forms of appearance information.",
+    "Gaussian and box filters are effective for distributed noise, while median filtering is strong for impulse noise.",
+    "Contrast enhancement improves visibility but can amplify noise and alter downstream thresholds.",
+    "Sobel and Laplacian operators estimate intensity discontinuities using different derivative models.",
+    "Canny-style processing combines smoothing, gradients, thresholding, and edge connectivity.",
+    "Global thresholds assume reasonably uniform illumination; adaptive thresholds use local statistics.",
+    "Morphological opening removes small foreground artifacts, while closing fills small holes and gaps.",
+    "PSNR and SSIM evaluate image similarity, while IoU and Dice evaluate segmentation masks.",
+    "Quality, latency, memory, numerical precision, and hardware implementation must be assessed together."
+  ]
+}
